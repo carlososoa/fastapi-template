@@ -1,0 +1,56 @@
+# Entorno virtual
+venv/
+env/
+
+# Bytecode Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+
+# Archivos de configuración sensibles
+.env
+.env.*
+!.env.example
+
+# Base de datos SQLite local
+*.db
+*.sqlite3
+
+# Directorios de logs y cache
+*.log
+.log/
+logs/
+*.pid
+
+# Compilados
+*.so
+*.dll
+
+# Caches de herramientas
+.mypy_cache/
+.pytest_cache/
+.cache/
+coverage.xml
+htmlcov/
+
+# VSCode / IDEs
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Uvicorn reload artifacts
+*.pid
+
+# Poetry / Pyproject stuff (por si acaso)
+.poetry/
+
+storage/
+.flake8
